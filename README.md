@@ -1,10 +1,7 @@
-# Getting started
+## Notebook
 
-1. Download the notebook `introduction-to-ner.ipynb`
-2. Go to [Kaggle](https://www.kaggle.com/) website
-3. If you have not signed in to Kaggle, please create an account.
-4. Click on Create a new notebook (Blue plus icon on the left)
-5. Click on `File`, `Import notebook` and drag and drop the downloaded notebook `introduction-to-ner.ipynb`
-6. Activate the GPU resource (You have to validate a telephone number in your account)
+Le notebook à trous, prévu pour deux séances de 3h, est disponible sur [Kaggle](https://www.kaggle.com/code/remakia/introduction-to-ner).
 
-Now you can run the cells !
+Le projet est présenté dans la section **Going Further** du notebook.
+
+La correction complète est disponible dans ce dépôt : `introduction-to-ner-correction.ipynb`.
